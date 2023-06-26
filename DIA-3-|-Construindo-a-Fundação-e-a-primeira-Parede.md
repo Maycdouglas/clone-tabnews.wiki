@@ -1,5 +1,5 @@
 ***
-# Construindo a Fundação e a primeira Parede
+# Construindo a Fundação
 ***
 Para construir a fundação, é importante definir a versão do Node.js que será utilizada no projeto e garantir que essa versão seja instalada na máquina de quem for executar o código no futuro. Para isso, abaixo estão os comandos utilizados e função de cada um deles.
 
@@ -19,3 +19,7 @@ Abaixo algumas anotações importantes:
 * `rc` presente no final de nomes de alguns arquivos significa <kbd>Run Commands</kbd>.
   * Nestes arquivos estão presentes instruções de inicialização do projeto.
   * Com o comando nvm install, o script é executado e instala-se o que foi mencionado no arquivo
+
+***
+# Construindo a primeira Parede
+***
