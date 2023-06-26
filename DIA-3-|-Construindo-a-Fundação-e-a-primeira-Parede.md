@@ -1,5 +1,5 @@
 ***
-#Construindo a Fundação e a primeira Parede
+# Construindo a Fundação e a primeira Parede
 ***
 Para construir a fundação, é importante definir a versão do Node.js que será utilizada no projeto e garantir que essa versão seja instalada na máquina de quem for executar o código no futuro. Para isso, abaixo estão os comandos utilizados e função de cada um deles.
 
