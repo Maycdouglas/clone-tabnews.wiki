@@ -20,11 +20,13 @@ Acesse o `package.json` e vá em `scripts`. Lá, preencha da seguinte forma: `"d
 O Next utiliza o sistema **File-Based Routing (Roteamento Baseado em Arquivos)**. Ou seja, o Next irá procurar em seu diretório (`pages` ou `app`) por um arquivo `.js` com o nome da rota mencionada na URL, por exemplo:
 
 **URL = www.site.com/produtos**
+
 **Arquivo: produtos.js**
 
 Outra forma de isso acontecer é através do nome da pasta. Basta ter um arquivo index.js dentro dela, veja:
 
 **pages > produtos > index.js**
+
 **URL = www.site.com/produtos**
 
 **OBS:** Caso exista um `index.js` dentro da pasta `pages`, esta será a `Home` do site.
