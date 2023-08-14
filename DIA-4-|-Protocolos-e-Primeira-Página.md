@@ -17,11 +17,13 @@ Com a dependência next instalada, podemos levantar o servidor, utilizando o com
 Acesse o `package.json` e vá em `scripts`. Lá, preencha da seguinte forma: `"dev": "next dev"`. Agora para levantar o servidor, basta utilizar o comando npm run dev.
 
 
-O Next utiliza o sistema **File-Based Routing (Roteamento Baseado em Arquivos)**. Ou seja, o Next irá procurar em seu diretório (`pages` ou `app`) por um arquivo `.js` com o nome da rota mencionada na URL, por exemplo: 
+O Next utiliza o sistema **File-Based Routing (Roteamento Baseado em Arquivos)**. Ou seja, o Next irá procurar em seu diretório (`pages` ou `app`) por um arquivo `.js` com o nome da rota mencionada na URL, por exemplo:
+
 **URL = www.site.com/produtos**
 **Arquivo: produtos.js**
 
 Outra forma de isso acontecer é através do nome da pasta. Basta ter um arquivo index.js dentro dela, veja:
+
 **pages > produtos > index.js**
 **URL = www.site.com/produtos**
 
