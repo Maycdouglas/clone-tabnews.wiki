@@ -2,9 +2,9 @@
 # Protocolos
 ***
 Existem vários tipos de protocolos, alguns deles são:
-**HTTP (Hypertext Transfer Protocol)**: Um protocolo que define regras para transferência de documentos que possuem referência no hypertext
-**FTP (File Transfer Protocol)**: Protocolo dedicado para transferência de arquivos.
-**SMTP (Simple Mail Transfer Protocol)**: Protocolo utilizado para transferência de mensagens de e-mail
+* **HTTP (Hypertext Transfer Protocol)**: Um protocolo que define regras para transferência de documentos que possuem referência no hypertext
+* **FTP (File Transfer Protocol)**: Protocolo dedicado para transferência de arquivos.
+* **SMTP (Simple Mail Transfer Protocol)**: Protocolo utilizado para transferência de mensagens de e-mail
 
 Um protrocolo é um acordo/padrão que segue regras conhecidas entre as duas partes que estão tentando se comunicar. Ou seja, ele define onde começar, por será dada e onde termina essa comunicação entre as partes.
 
