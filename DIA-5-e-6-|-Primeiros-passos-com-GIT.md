@@ -14,6 +14,9 @@
 * `git commit -m "insira uma mensagem aqui"` -> Coloca os arquivos que estavam no estágio STAGED no estágio COMMITED, registrando o commit no repositório
 * `git diff` -> mostra as diferenças entre o último commit e o repositório atual
 * `git commit --amend` -> emenda as alterações atuais com o commit anterior
+* `git push` -> Empurra os arquivos locais para o repositório online
+* `git push -f` ou `git push --force` -> Força o empurrão dos arquivos locais para o repositório online
+* `git pull` -> Puxa os arquivos online para o repositório local
 
 
 
