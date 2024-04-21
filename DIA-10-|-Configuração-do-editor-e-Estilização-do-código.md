@@ -12,3 +12,6 @@ Essa ferramenta permite que todos os colaboradores utilizem automaticamente as m
 ***
 # Estilização do código
 ***
+Para manter uma padronização do código, usaremos o Prettier.
+* Execute o comando `npm install prettier -D`. O `-D` é para indicar que ele deve ser salvo como uma dependência somente de desenvolvimento.
+** a
