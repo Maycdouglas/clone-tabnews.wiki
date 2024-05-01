@@ -15,4 +15,4 @@ Uma vez com o domínio comprado, basta acessar a Vercel (ou outra plataforma que
 9. Aguarde algumas horas para as mudanças serem confirmadas.
 
 Links importantes:
-* [whatsmydns.net](whatsmydns.net)
+* [whatsmydns.net](https://www.whatsmydns.net/)
