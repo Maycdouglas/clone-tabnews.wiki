@@ -13,3 +13,6 @@ Uma vez com o domínio comprado, basta acessar a Vercel (ou outra plataforma que
 7. Acesse o site do registrador escolhido (nosso caso é o dominio.com.br)
 8. Vá em Alterar Servidores DNS e cole os itens copiados.
 9. Aguarde algumas horas para as mudanças serem confirmadas.
+
+Links importantes:
+* [whatsmydns.net](whatsmydns.net)
