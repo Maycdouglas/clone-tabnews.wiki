@@ -12,7 +12,7 @@ Migrations (Migrações): node-pg-migrate
 ***
 * `docker --version` - informa a versão instalada do docker
 * `docker-compose --version` - informa a versão instalada do docker compose
-* - essa forma será descontinuada e substituída por `docker compose`
+  - essa forma será descontinuada e substituída por `docker compose`
 * Deve criar, na raiz do projeto, um arquivo chamado `compose.yaml`. Nele será configurado o container do docker
 * > Este arquivo deve contar com a imagem. A imagem é como se fosse um arquivo .EXE que será executado pelo container de acordo com as configurações feitas no Docker File.
 * > Existem repositórios de imagem, como por exemplo o Docker Hub.
