@@ -32,3 +32,9 @@ Migrations (Migrações): node-pg-migrate
 * `sudo apt install postgresql-client` - instala apenas o client do postgres.
   - Pressione Y quando for perguntado
 * `docker compose up -d --force-recreat` - recria o container
+* `psql --host=localhost --username=postgres --port=5432` - cria um link entre o mundo externo e o mundo interno
+  - será necessário digitar a senha definida anteriormente
+  - rode um comando SQL para testar, como por exemplo `SELECT 1 + 1;`
+* Mova o arquivo compose.yaml para a pasta infra.
+  - será necessário informar isso no comando de subir o container, assim:
+    - `docker compose --file infra/compose.yaml up` ou `docker compose -f infra/compose.yaml up`
